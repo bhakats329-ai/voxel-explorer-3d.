@@ -1,0 +1,5 @@
+Android packaging is version/toolchain-specific. Follow the official Panda3D Android guide:
+https://docs.panda3d.org/1.10/python/deployment/android
+
+Build a debug APK first, test on a real device, then configure signing and create an AAB.
+This project includes Android-oriented touch UI but is not a prebuilt APK/AAB.
